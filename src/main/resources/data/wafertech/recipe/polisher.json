@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["IDI", "CPC", "CCC"], "key": { "I": { "tag": "c:ingots/iron" }, "D": { "item": "minecraft:diamond" }, "P": { "item": "minecraft:piston" }, "C": { "item": "wafertech:machine_casing" } }, "result": { "id": "wafertech:polisher", "count": 1 } }

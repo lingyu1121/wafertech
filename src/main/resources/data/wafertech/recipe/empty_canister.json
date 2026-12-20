@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["N", "I", "I"], "key": { "N": { "tag": "c:nuggets/iron" }, "I": { "tag": "c:ingots/iron" } }, "result": { "id": "wafertech:empty_canister", "count": 2 } }

@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["URU", "ECE", "CCC"], "key": { "U": { "tag": "c:ingots/copper" }, "R": { "tag": "c:storage_blocks/redstone" }, "E": { "item": "wafertech:electrode" }, "C": { "item": "wafertech:machine_casing" } }, "result": { "id": "wafertech:electrolyzer", "count": 1 } }

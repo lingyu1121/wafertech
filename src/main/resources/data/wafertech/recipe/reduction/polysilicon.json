@@ -1,0 +1,1 @@
+{ "type": "wafertech:silicon_reduction", "material": { "item": "wafertech:trichlorosilane", "count": 2 }, "reductant": { "item": "wafertech:hydrogen_canister", "count": 1 }, "result": { "id": "wafertech:polysilicon", "count": 1 }, "time": 400 }

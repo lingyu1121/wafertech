@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["K K", "KRK", "KUK"], "key": { "K": { "tag": "minecraft:coals" }, "R": { "tag": "c:dusts/redstone" }, "U": { "tag": "c:ingots/copper" } }, "result": { "id": "wafertech:heater", "count": 1 } }

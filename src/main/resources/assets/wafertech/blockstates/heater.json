@@ -1,0 +1,1 @@
+{ "variants": { "formed=false": { "model": "wafertech:block/heater" }, "formed=true": { "model": "wafertech:block/formed" } } }

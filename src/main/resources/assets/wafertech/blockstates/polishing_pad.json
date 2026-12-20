@@ -1,0 +1,1 @@
+{ "variants": { "formed=false": { "model": "wafertech:block/polishing_pad" }, "formed=true": { "model": "wafertech:block/formed" } } }

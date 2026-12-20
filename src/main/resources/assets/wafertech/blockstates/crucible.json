@@ -1,0 +1,1 @@
+{ "variants": { "formed=false": { "model": "wafertech:block/crucible" }, "formed=true": { "model": "wafertech:block/formed" } } }

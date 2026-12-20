@@ -1,0 +1,1 @@
+{ "parent": "minecraft:block/orientable_with_bottom", "textures": { "top": "wafertech:block/machine_top", "bottom": "wafertech:block/machine_bottom", "side": "wafertech:block/machine_side", "front": "wafertech:block/crystal_furnace_front" } }

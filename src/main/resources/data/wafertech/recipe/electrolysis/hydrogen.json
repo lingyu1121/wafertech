@@ -1,0 +1,1 @@
+{ "type": "wafertech:electrolysis", "reductant": { "item": "wafertech:empty_canister", "count": 1 }, "result": { "id": "wafertech:hydrogen_canister", "count": 1 }, "time": 100 }

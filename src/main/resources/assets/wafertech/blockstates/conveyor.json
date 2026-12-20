@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "wafertech:block/conveyor", "y": 0 },
+    "facing=east": { "model": "wafertech:block/conveyor", "y": 90 },
+    "facing=south": { "model": "wafertech:block/conveyor", "y": 180 },
+    "facing=west": { "model": "wafertech:block/conveyor", "y": 270 }
+  }
+}

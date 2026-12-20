@@ -1,0 +1,1 @@
+{ "parent": "wafertech:casing", "display": { "icon": { "id": "wafertech:evaporation_pond" }, "title": { "translate": "advancement.wafertech.pond_formed.title" }, "description": { "translate": "advancement.wafertech.pond_formed.description" } }, "criteria": { "done": { "trigger": "minecraft:impossible" } } }

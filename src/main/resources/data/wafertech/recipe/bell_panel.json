@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": [" I ", "IUI", " I "], "key": { "I": { "tag": "c:ingots/iron" }, "U": { "tag": "c:ingots/copper" } }, "result": { "id": "wafertech:bell_panel", "count": 4 } }

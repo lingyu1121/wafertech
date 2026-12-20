@@ -1,0 +1,1 @@
+{ "variants": { "formed=false": { "model": "wafertech:block/distillation_tray" }, "formed=true": { "model": "wafertech:block/formed" } } }

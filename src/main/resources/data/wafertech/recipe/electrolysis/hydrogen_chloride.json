@@ -1,0 +1,1 @@
+{ "type": "wafertech:electrolysis", "material": { "tag": "c:dusts/salt", "count": 1 }, "reductant": { "item": "wafertech:empty_canister", "count": 2 }, "result": { "id": "wafertech:hydrogen_chloride", "count": 2 }, "time": 200 }

@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["QWQ"], "key": { "Q": { "item": "minecraft:quartz" }, "W": { "item": "minecraft:water_bucket" } }, "result": { "id": "wafertech:polishing_slurry", "count": 4 } }

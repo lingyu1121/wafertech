@@ -1,0 +1,1 @@
+{ "type": "minecraft:block", "pools": [ { "rolls": 1, "entries": [ { "type": "minecraft:item", "name": "wafertech:gas_tank", "functions": [ { "function": "minecraft:copy_components", "source": "block_entity", "include": [ "wafertech:tank_contents" ] } ] } ], "conditions": [ { "condition": "minecraft:survives_explosion" } ] } ] }

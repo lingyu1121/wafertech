@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["C", "H"], "key": { "H": { "item": "wafertech:conveyor" }, "C": { "item": "wafertech:machine_casing" } }, "result": { "id": "wafertech:output_port", "count": 1 } }

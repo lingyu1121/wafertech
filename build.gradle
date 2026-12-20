@@ -1,0 +1,74 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.151'
+}
+
+version = '0.13.0'
+group = 'wafertech'
+base.archivesName = 'wafertech'
+
+// Optional: -PoutDir=<short path> keeps build output out of very long folders on Windows
+if (project.hasProperty('outDir')) {
+    layout.buildDirectory = file(project.property('outDir') + '/build')
+}
+def runRoot = project.hasProperty('outDir') ? file(project.property('outDir') + '/run') : file('run')
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+neoForge {
+    version = '21.1.268'
+    runs {
+        client {
+            client()
+            gameDirectory = new File(runRoot, 'client')
+        }
+        // Builds a test world and saves screenshots of the machines and the guide book
+        shots {
+            client()
+            gameDirectory = new File(runRoot, 'shots')
+            systemProperty 'wafertech.shots', 'true'
+            programArguments.addAll '--width', '1280', '--height', '800'
+        }
+        // Builds the whole production line on a bordered floor and leaves the game open to play
+        line {
+            client()
+            gameDirectory = new File(runRoot, 'line')
+            systemProperty 'wafertech.line', 'true'
+        }
+        gameTestServer {
+            type = 'gameTestServer'
+            gameDirectory = new File(runRoot, 'test')
+            systemProperty 'neoforge.enabledGameTestNamespaces', 'wafertech'
+            // Saves the Ponder scene structures of every machine into the resources
+            systemProperty 'wafertech.ponder', file('src/main/resources/assets/wafertech/ponder').absolutePath
+        }
+    }
+    mods {
+        wafertech { sourceSet sourceSets.main }
+    }
+}
+repositories {
+    maven {
+        url = 'https://modmaven.dev/'
+        content { includeGroup 'mekanism' }
+    }
+    maven {
+        url = 'https://maven.createmod.net'
+        content { includeGroup 'net.createmod.ponder'; includeGroup 'dev.engine-room.flywheel' }
+    }
+}
+// Mekanism is optional: only its API is used to compile the gas support, and it is never bundled
+dependencies {
+    compileOnly 'mekanism:Mekanism:1.21.1-10.7.20.86:api'
+    // Ponder (Create's in-game scenes, hold W on an item); needs Flywheel on the client
+    implementation 'net.createmod.ponder:Ponder-NeoForge-1.21.1:1.0.69'
+    runtimeOnly 'dev.engine-room.flywheel:flywheel-neoforge-1.21.1:1.0.7'
+}
+// -PmekJar=<path to a Mekanism jar> runs the game or the tests with Mekanism, to check the gas support
+if (project.hasProperty('mekJar')) {
+    dependencies { runtimeOnly files(project.property('mekJar')) }
+}
+
+// Development helpers stay out of the released mod
+jar { exclude 'wafertech/dev/**', 'wafertech/test/**', 'data/wafertech/structure/**' }

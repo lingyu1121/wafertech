@@ -1,0 +1,1 @@
+{ "parent": "wafertech:pond_formed", "display": { "icon": { "id": "wafertech:electrolyzer" }, "title": { "translate": "advancement.wafertech.electrolyzer_formed.title" }, "description": { "translate": "advancement.wafertech.electrolyzer_formed.description" } }, "criteria": { "done": { "trigger": "minecraft:impossible" } } }

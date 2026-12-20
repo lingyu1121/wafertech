@@ -1,0 +1,1 @@
+{ "type": "wafertech:cleaning", "material": { "item": "wafertech:polished_wafer", "count": 4 }, "reductant": { "item": "wafertech:hydrogen_chloride", "count": 1 }, "result": { "id": "wafertech:blank_wafer", "count": 4 }, "time": 240 }

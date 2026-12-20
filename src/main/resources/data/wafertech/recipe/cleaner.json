@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["IUI", "CPC", "CCC"], "key": { "I": { "tag": "c:ingots/iron" }, "U": { "item": "minecraft:cauldron" }, "P": { "item": "minecraft:piston" }, "C": { "item": "wafertech:machine_casing" } }, "result": { "id": "wafertech:cleaner", "count": 1 } }

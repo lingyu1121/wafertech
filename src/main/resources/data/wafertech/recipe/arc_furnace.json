@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["UUU", "CFC", "CCC"], "key": { "U": { "tag": "c:ingots/copper" }, "C": { "item": "wafertech:machine_casing" }, "F": { "item": "minecraft:furnace" } }, "result": { "id": "wafertech:arc_furnace", "count": 1 } }

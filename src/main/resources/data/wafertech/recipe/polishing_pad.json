@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["WWW", "III"], "key": { "W": { "item": "minecraft:white_wool" }, "I": { "tag": "c:ingots/iron" } }, "result": { "id": "wafertech:polishing_pad", "count": 1 } }

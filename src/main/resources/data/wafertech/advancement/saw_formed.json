@@ -1,0 +1,1 @@
+{ "parent": "wafertech:silicon_ingot", "display": { "icon": { "id": "wafertech:wire_saw" }, "title": { "translate": "advancement.wafertech.saw_formed.title" }, "description": { "translate": "advancement.wafertech.saw_formed.description" } }, "criteria": { "done": { "trigger": "minecraft:impossible" } } }

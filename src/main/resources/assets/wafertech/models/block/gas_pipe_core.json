@@ -1,0 +1,43 @@
+{
+    "render_type":  "minecraft:translucent",
+    "parent":  "minecraft:block/block",
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "south":  {
+                                                     "texture":  "#glass"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#glass"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#glass"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#glass"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#glass"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#glass"
+                                                }
+                                   },
+                         "from":  [
+                                      6,
+                                      6,
+                                      6
+                                  ],
+                         "to":  [
+                                    10,
+                                    10,
+                                    10
+                                ]
+                     }
+                 ],
+    "textures":  {
+                     "glass":  "wafertech:block/pipe_glass",
+                     "fit":  "wafertech:block/steel_plate",
+                     "particle":  "wafertech:block/pipe_glass"
+                 }
+}

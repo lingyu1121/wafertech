@@ -1,0 +1,1 @@
+{ "type": "wafertech:arc_smelting", "material": { "tag": "c:sands", "count": 4 }, "reductant": { "tag": "minecraft:coals", "count": 1 }, "result": { "id": "wafertech:raw_silicon", "count": 1 }, "time": 200 }

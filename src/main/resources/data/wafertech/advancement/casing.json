@@ -1,0 +1,1 @@
+{ "parent": "wafertech:root", "display": { "icon": { "id": "wafertech:machine_casing" }, "title": { "translate": "advancement.wafertech.casing.title" }, "description": { "translate": "advancement.wafertech.casing.description" } }, "criteria": { "done": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [ { "items": "wafertech:machine_casing" } ] } } } }

@@ -1,0 +1,1 @@
+{ "parent": "wafertech:polished_wafer", "display": { "icon": { "id": "wafertech:cleaner" }, "title": { "translate": "advancement.wafertech.cleaner_formed.title" }, "description": { "translate": "advancement.wafertech.cleaner_formed.description" } }, "criteria": { "done": { "trigger": "minecraft:impossible" } } }

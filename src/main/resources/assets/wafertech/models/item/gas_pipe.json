@@ -1,0 +1,107 @@
+{
+    "render_type":  "minecraft:translucent",
+    "parent":  "minecraft:block/block",
+    "elements":  [
+                     {
+                         "faces":  {
+                                       "south":  {
+                                                     "texture":  "#glass"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#glass"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#glass"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#glass"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#glass"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#glass"
+                                                }
+                                   },
+                         "from":  [
+                                      6,
+                                      6,
+                                      0.6
+                                  ],
+                         "to":  [
+                                    10,
+                                    10,
+                                    15.4
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "south":  {
+                                                     "texture":  "#fit"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#fit"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#fit"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#fit"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#fit"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#fit"
+                                                }
+                                   },
+                         "from":  [
+                                      5.5,
+                                      5.5,
+                                      0
+                                  ],
+                         "to":  [
+                                    10.5,
+                                    10.5,
+                                    0.6
+                                ]
+                     },
+                     {
+                         "faces":  {
+                                       "south":  {
+                                                     "texture":  "#fit"
+                                                 },
+                                       "north":  {
+                                                     "texture":  "#fit"
+                                                 },
+                                       "up":  {
+                                                  "texture":  "#fit"
+                                              },
+                                       "west":  {
+                                                    "texture":  "#fit"
+                                                },
+                                       "down":  {
+                                                    "texture":  "#fit"
+                                                },
+                                       "east":  {
+                                                    "texture":  "#fit"
+                                                }
+                                   },
+                         "from":  [
+                                      5.5,
+                                      5.5,
+                                      15.4
+                                  ],
+                         "to":  [
+                                    10.5,
+                                    10.5,
+                                    16
+                                ]
+                     }
+                 ],
+    "textures":  {
+                     "glass":  "wafertech:block/pipe_glass",
+                     "fit":  "wafertech:block/steel_plate",
+                     "particle":  "wafertech:block/pipe_glass"
+                 }
+}

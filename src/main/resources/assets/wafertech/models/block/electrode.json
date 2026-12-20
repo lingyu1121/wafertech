@@ -1,0 +1,1 @@
+{ "parent": "minecraft:block/cube_column", "textures": { "end": "wafertech:block/electrode_top", "side": "wafertech:block/electrode_side" } }

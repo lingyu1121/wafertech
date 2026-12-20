@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["YWY"], "key": { "Y": { "item": "minecraft:clay_ball" }, "W": { "item": "minecraft:water_bucket" } }, "result": { "id": "wafertech:cutting_fluid", "count": 4 } }

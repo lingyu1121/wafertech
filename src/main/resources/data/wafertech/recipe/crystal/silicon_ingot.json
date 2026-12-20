@@ -1,0 +1,1 @@
+{ "type": "wafertech:crystal_growing", "material": { "item": "wafertech:polysilicon", "count": 4 }, "reductant": { "item": "wafertech:seed_crystal", "count": 1 }, "result": { "id": "wafertech:silicon_ingot", "count": 1 }, "time": 600 }

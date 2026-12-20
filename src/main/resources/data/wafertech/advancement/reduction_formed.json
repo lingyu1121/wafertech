@@ -1,0 +1,1 @@
+{ "parent": "wafertech:trichlorosilane", "display": { "icon": { "id": "wafertech:reduction_furnace" }, "title": { "translate": "advancement.wafertech.reduction_formed.title" }, "description": { "translate": "advancement.wafertech.reduction_formed.description" } }, "criteria": { "done": { "trigger": "minecraft:impossible" } } }

@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["P", "Q"], "key": { "P": { "item": "wafertech:polysilicon" }, "Q": { "item": "minecraft:quartz" } }, "result": { "id": "wafertech:seed_crystal", "count": 4 } }

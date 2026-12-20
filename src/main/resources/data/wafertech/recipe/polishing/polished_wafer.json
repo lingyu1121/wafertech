@@ -1,0 +1,1 @@
+{ "type": "wafertech:polishing", "material": { "item": "wafertech:sliced_wafer", "count": 2 }, "reductant": { "item": "wafertech:polishing_slurry", "count": 1 }, "result": { "id": "wafertech:polished_wafer", "count": 2 }, "time": 200 }

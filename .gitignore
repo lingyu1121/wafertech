@@ -1,0 +1,14 @@
+# Gradle and build output
+.gradle/
+build/
+run/
+out/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+# Preview screenshots
+preview_*.png
+overview_*.png
+# IDE
+.idea/
+*.iml
+.vscode/

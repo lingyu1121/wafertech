@@ -1,0 +1,1 @@
+{ "parent": "wafertech:formed", "display": { "icon": { "id": "wafertech:raw_silicon" }, "title": { "translate": "advancement.wafertech.raw_silicon.title" }, "description": { "translate": "advancement.wafertech.raw_silicon.description" } }, "criteria": { "done": { "trigger": "minecraft:inventory_changed", "conditions": { "items": [ { "items": "wafertech:raw_silicon" } ] } } } }

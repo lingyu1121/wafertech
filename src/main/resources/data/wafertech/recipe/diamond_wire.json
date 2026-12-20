@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["NNN", "IDI", "NNN"], "key": { "N": { "tag": "c:nuggets/iron" }, "I": { "tag": "c:ingots/iron" }, "D": { "tag": "c:gems/diamond" } }, "result": { "id": "wafertech:diamond_wire", "count": 1 } }

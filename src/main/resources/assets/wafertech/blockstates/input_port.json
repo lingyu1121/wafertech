@@ -1,0 +1,1 @@
+{ "variants": { "formed=false": { "model": "wafertech:block/input_port" }, "formed=true": { "model": "wafertech:block/formed" } } }

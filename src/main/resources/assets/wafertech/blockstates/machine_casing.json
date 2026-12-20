@@ -1,0 +1,1 @@
+{ "variants": { "formed=false": { "model": "wafertech:block/machine_casing" }, "formed=true": { "model": "wafertech:block/formed" } } }

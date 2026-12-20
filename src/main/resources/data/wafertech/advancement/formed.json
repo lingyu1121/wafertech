@@ -1,0 +1,1 @@
+{ "parent": "wafertech:casing", "display": { "icon": { "id": "wafertech:arc_furnace" }, "title": { "translate": "advancement.wafertech.formed.title" }, "description": { "translate": "advancement.wafertech.formed.description" } }, "criteria": { "done": { "trigger": "minecraft:impossible" } } }

@@ -1,0 +1,1 @@
+{ "parent": "wafertech:polysilicon", "display": { "icon": { "id": "wafertech:crystal_furnace" }, "title": { "translate": "advancement.wafertech.crystal_formed.title" }, "description": { "translate": "advancement.wafertech.crystal_formed.description" } }, "criteria": { "done": { "trigger": "minecraft:impossible" } } }

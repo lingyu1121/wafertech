@@ -1,0 +1,1 @@
+{ "parent": "wafertech:sliced_wafer", "display": { "icon": { "id": "wafertech:polisher" }, "title": { "translate": "advancement.wafertech.polisher_formed.title" }, "description": { "translate": "advancement.wafertech.polisher_formed.description" } }, "criteria": { "done": { "trigger": "minecraft:impossible" } } }

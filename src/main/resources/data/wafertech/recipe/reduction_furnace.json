@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["IQI", "CRC", "CCC"], "key": { "I": { "tag": "c:ingots/iron" }, "Q": { "item": "minecraft:quartz" }, "R": { "item": "wafertech:raw_silicon" }, "C": { "item": "wafertech:machine_casing" } }, "result": { "id": "wafertech:reduction_furnace", "count": 1 } }

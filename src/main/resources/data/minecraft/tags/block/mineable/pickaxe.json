@@ -1,0 +1,30 @@
+{
+    "values":  [
+                   "wafertech:machine_casing",
+                   "wafertech:evaporation_pond",
+                   "wafertech:electrolyzer",
+                   "wafertech:arc_furnace",
+                   "wafertech:reduction_furnace",
+                   "wafertech:bell_panel",
+                   "wafertech:crystal_furnace",
+                   "wafertech:heater",
+                   "wafertech:wire_saw",
+                   "wafertech:wire_roller",
+                   "wafertech:diamond_wire",
+                   "wafertech:crystal_puller_head",
+                   "wafertech:crucible",
+                   "wafertech:electrode",
+                   "wafertech:reinforced_glass",
+                   "wafertech:input_port",
+                   "wafertech:output_port",
+                   "wafertech:conveyor",
+                   "wafertech:chlorination_tower",
+                   "wafertech:distillation_tray",
+                   "wafertech:gas_tank",
+                   "wafertech:gas_pipe",
+                   "wafertech:polisher",
+                   "wafertech:polishing_pad",
+                   "wafertech:cleaner",
+                   "wafertech:cleaning_tank"
+               ]
+}

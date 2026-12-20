@@ -1,0 +1,1 @@
+{ "parent": "wafertech:raw_silicon", "display": { "icon": { "id": "wafertech:chlorination_tower" }, "title": { "translate": "advancement.wafertech.tower_formed.title" }, "description": { "translate": "advancement.wafertech.tower_formed.description" } }, "criteria": { "done": { "trigger": "minecraft:impossible" } } }

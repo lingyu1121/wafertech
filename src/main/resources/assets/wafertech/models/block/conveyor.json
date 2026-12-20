@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": { "particle": "wafertech:block/conveyor_side", "belt": "wafertech:block/conveyor_belt", "side": "wafertech:block/conveyor_side", "end": "wafertech:block/conveyor_end" },
+  "elements": [
+    { "from": [2, 1, 0], "to": [14, 6, 16], "faces": { "up": { "uv": [2, 0, 14, 16], "texture": "#belt" }, "down": { "uv": [2, 0, 14, 16], "texture": "#end" }, "north": { "uv": [2, 10, 14, 15], "texture": "#end" }, "south": { "uv": [2, 10, 14, 15], "texture": "#end" } } },
+    { "from": [0, 0, 0], "to": [2, 7, 16], "faces": { "west": { "uv": [0, 9, 16, 16], "texture": "#side" }, "east": { "uv": [0, 9, 16, 16], "texture": "#side" }, "up": { "uv": [0, 0, 2, 16], "texture": "#side" }, "down": { "uv": [0, 0, 2, 16], "texture": "#side" }, "north": { "uv": [0, 9, 2, 16], "texture": "#side" }, "south": { "uv": [0, 9, 2, 16], "texture": "#side" } } },
+    { "from": [14, 0, 0], "to": [16, 7, 16], "faces": { "west": { "uv": [0, 9, 16, 16], "texture": "#side" }, "east": { "uv": [0, 9, 16, 16], "texture": "#side" }, "up": { "uv": [0, 0, 2, 16], "texture": "#side" }, "down": { "uv": [0, 0, 2, 16], "texture": "#side" }, "north": { "uv": [0, 9, 2, 16], "texture": "#side" }, "south": { "uv": [0, 9, 2, 16], "texture": "#side" } } }
+  ]
+}

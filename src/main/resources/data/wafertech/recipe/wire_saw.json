@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["ISI", "CPC", "CCC"], "key": { "I": { "tag": "c:ingots/iron" }, "S": { "item": "wafertech:silicon_ingot" }, "P": { "item": "minecraft:piston" }, "C": { "item": "wafertech:machine_casing" } }, "result": { "id": "wafertech:wire_saw", "count": 1 } }

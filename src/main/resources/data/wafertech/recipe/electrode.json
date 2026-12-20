@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["U", "K", "K"], "key": { "U": { "tag": "c:ingots/copper" }, "K": { "tag": "minecraft:coals" } }, "result": { "id": "wafertech:electrode", "count": 1 } }

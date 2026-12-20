@@ -1,0 +1,1 @@
+{ "type": "wafertech:wire_sawing", "material": { "item": "wafertech:silicon_ingot", "count": 1 }, "reductant": { "item": "wafertech:cutting_fluid", "count": 1 }, "result": { "id": "wafertech:sliced_wafer", "count": 8 }, "time": 400 }

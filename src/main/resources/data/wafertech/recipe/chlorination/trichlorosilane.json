@@ -1,0 +1,1 @@
+{ "type": "wafertech:chlorination", "material": { "item": "wafertech:raw_silicon", "count": 2 }, "reductant": { "item": "wafertech:hydrogen_chloride", "count": 1 }, "result": { "id": "wafertech:trichlorosilane", "count": 2 }, "time": 200 }

@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["KKK", "IRI"], "key": { "K": { "item": "minecraft:dried_kelp" }, "I": { "tag": "c:ingots/iron" }, "R": { "item": "minecraft:redstone" } }, "result": { "id": "wafertech:conveyor", "count": 6 } }

@@ -1,0 +1,1 @@
+{ "parent": "minecraft:block/cube_bottom_top", "textures": { "top": "wafertech:block/machine_top", "bottom": "wafertech:block/machine_bottom", "side": "wafertech:block/crystal_puller_head" } }

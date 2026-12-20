@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["IPI", "CDC", "CCC"], "key": { "I": { "tag": "c:ingots/iron" }, "P": { "item": "wafertech:polysilicon" }, "D": { "item": "minecraft:comparator" }, "C": { "item": "wafertech:machine_casing" } }, "result": { "id": "wafertech:crystal_furnace", "count": 1 } }

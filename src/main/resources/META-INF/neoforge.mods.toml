@@ -1,0 +1,31 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "wafertech"
+version = "0.1.0"
+displayName = "Wafer Tech"
+description = "Semiconductor manufacturing, from sand to silicon wafers."
+
+[[dependencies.wafertech]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.wafertech]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+# 機器的 Ponder 演示（按住 W）；只有玩家端需要
+[[dependencies.wafertech]]
+modId = "ponder"
+type = "required"
+versionRange = "[1.0.60,)"
+ordering = "NONE"
+side = "CLIENT"

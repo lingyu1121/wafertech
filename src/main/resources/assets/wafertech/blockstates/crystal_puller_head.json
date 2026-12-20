@@ -1,0 +1,1 @@
+{ "variants": { "formed=false": { "model": "wafertech:block/crystal_puller_head" }, "formed=true": { "model": "wafertech:block/formed" } } }

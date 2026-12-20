@@ -1,0 +1,1 @@
+{ "type": "minecraft:crafting_shaped", "category": "misc", "pattern": ["IWI", "CFC", "CCC"], "key": { "I": { "tag": "c:ingots/iron" }, "W": { "item": "minecraft:water_bucket" }, "F": { "item": "minecraft:furnace" }, "C": { "item": "wafertech:machine_casing" } }, "result": { "id": "wafertech:evaporation_pond", "count": 1 } }
